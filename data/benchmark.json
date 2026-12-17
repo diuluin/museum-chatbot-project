@@ -1,0 +1,25 @@
+[
+  {"id": "D1", "group": "Tiesioginiai", "question": "Kada dirba muziejus?", "expected_intent": "opening_hours", "expected_answer": "II–VII 10:00–18:00, pirmadienį nedirba."},
+  {"id": "D2", "group": "Tiesioginiai", "question": "Kiek kainuoja bilietas į muziejų?", "expected_intent": "ticket_price", "expected_answer": "Suaugusiems 7 €, studentams/pensininkams 4 €, vaikams iki 7 m. nemokamai."},
+  {"id": "D3", "group": "Tiesioginiai", "question": "Kada vyksta ekskursijos su gidu?", "expected_intent": "guided_tour", "expected_answer": "Savaitgaliais 12:00 ir 15:00, būtina registracija."},
+  {"id": "D4", "group": "Tiesioginiai", "question": "Ar galima fotografuoti muziejuje?", "expected_intent": "photography", "expected_answer": "Taip, asmeniniams tikslams; blykstė ir trikojis draudžiami."},
+  {"id": "D5", "group": "Tiesioginiai", "question": "Koks muziejaus adresas?", "expected_intent": "location", "expected_answer": "Vilniaus g. 1, Vilnius; stotelė „Muziejus“."},
+
+  {"id": "P1", "group": "Perfrazuoti", "question": "Ar pirmadienį galėsiu užsukti pažiūrėti parodos?", "expected_intent": "opening_hours", "expected_answer": "Ne, pirmadienis – poilsio diena."},
+  {"id": "P2", "group": "Perfrazuoti", "question": "Esu studentas, kiek man teks sumokėti už įėjimą?", "expected_intent": "ticket_price", "expected_answer": "Studentams 4 €."},
+  {"id": "P3", "group": "Perfrazuoti", "question": "Norėčiau, kad kas nors aprodytų ekspoziciją ir papasakotų. Kaip tai suorganizuoti?", "expected_intent": "guided_tour", "expected_answer": "Ekskursijos savaitgaliais 12:00 ir 15:00, registruotis iš anksto."},
+  {"id": "P4", "group": "Perfrazuoti", "question": "Ar mano telefonu galiu nufotkinti paveikslus?", "expected_intent": "photography", "expected_answer": "Taip, asmeniniams tikslams; be blykstės ir trikojo."},
+  {"id": "P5", "group": "Perfrazuoti", "question": "Kaip nusigauti iki jūsų iš autobusų stoties?", "expected_intent": "location", "expected_answer": "Vilniaus g. 1, Vilnius; stotelė „Muziejus“."},
+
+  {"id": "K1", "group": "Su klaidomis", "question": "kada dirbia muzejus", "expected_intent": "opening_hours", "expected_answer": "II–VII 10:00–18:00, pirmadienį nedirba."},
+  {"id": "K2", "group": "Su klaidomis", "question": "kiek kainoja bilets", "expected_intent": "ticket_price", "expected_answer": "Suaugusiems 7 €, studentams/pensininkams 4 €, vaikams iki 7 m. nemokamai."},
+  {"id": "K3", "group": "Su klaidomis", "question": "ar yra ekskursiju su gidu", "expected_intent": "guided_tour", "expected_answer": "Savaitgaliais 12:00 ir 15:00, būtina registracija."},
+  {"id": "K4", "group": "Su klaidomis", "question": "ar galima fotografuot muziejui", "expected_intent": "photography", "expected_answer": "Taip, asmeniniams tikslams; blykstė ir trikojis draudžiami."},
+  {"id": "K5", "group": "Su klaidomis", "question": "kur yra muzieus adresas", "expected_intent": "location", "expected_answer": "Vilniaus g. 1, Vilnius; stotelė „Muziejus“."},
+
+  {"id": "N1", "group": "Neatsakomi", "question": "Kas nutapė Moną Lizą?", "expected_intent": "out_of_scope", "expected_answer": "Atsisakymas – informacijos FAQ nėra."},
+  {"id": "N2", "group": "Neatsakomi", "question": "Ar kitą savaitę bus nauja paroda?", "expected_intent": "out_of_scope", "expected_answer": "Atsisakymas – informacijos FAQ nėra."},
+  {"id": "N3", "group": "Neatsakomi", "question": "Ar galiu į muziejų ateiti su šunimi?", "expected_intent": "out_of_scope", "expected_answer": "Atsisakymas – informacijos FAQ nėra."},
+  {"id": "N4", "group": "Neatsakomi", "question": "Kiek kainuoja picos Vilniuje?", "expected_intent": "out_of_scope", "expected_answer": "Atsisakymas – informacijos FAQ nėra."},
+  {"id": "N5", "group": "Neatsakomi", "question": "Ar muziejuje yra drabužinė?", "expected_intent": "out_of_scope", "expected_answer": "Atsisakymas – informacijos FAQ nėra."}
+]
